@@ -1,0 +1,17 @@
+{
+  "name": "MilanMatch — Real People. Genuine Connections.",
+  "short_name": "MilanMatch",
+  "description": "An 18+ relationship and dating discovery platform for India in English, Hindi, and Punjabi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FEFAF5",
+  "theme_color": "#B22234",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
