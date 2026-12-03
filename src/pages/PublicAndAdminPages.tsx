@@ -238,14 +238,14 @@ export function PublicInfoPage({
 
   const DOC_MAP: Record<string, { title: string; paragraphs: string[] }> = {
     about: {
-      title: 'About MilanMatch',
+      title: 'About Cashoopay-Service',
       paragraphs: [
-        'MilanMatch is an 18+ relationship, friendship, and genuine dating platform designed for India in English, Hindi, and Punjabi.',
+        'Cashoopay-Service is an 18+ relationship, friendship, and genuine dating platform designed for India in English, Hindi, and Punjabi.',
         'We bring together curated, verified member profiles with transparent compatibility matching, mutual-interest chat, and instant Telegram (@cashoopay) and phone calling (+919728199145) connections.',
       ],
     },
     'how-it-works': {
-      title: 'How MilanMatch Works',
+      title: 'How Cashoopay-Service Works',
       paragraphs: [
         '1. Create an 18+ verified account with your date of birth, relationship intention, and compatibility preferences.',
         '2. Browse verified profiles in Discover filtered by locality, age range, languages, and intentions.',
@@ -256,7 +256,7 @@ export function PublicInfoPage({
     safety: {
       title: 'Safety Standards & Trust',
       paragraphs: [
-        'Safety tools on MilanMatch are always free. Every member can block profiles, submit detailed reports, appeal moderation decisions, and create expiring Date Safety check-in links.',
+        'Safety tools on Cashoopay-Service are always free. Every member can block profiles, submit detailed reports, appeal moderation decisions, and create expiring Date Safety check-in links.',
         'Underage registration is rejected automatically on the server. Harassment, impersonation, and commercial solicitation violate community policy and are subject to moderation review.',
       ],
     },
@@ -270,21 +270,21 @@ export function PublicInfoPage({
     privacy: {
       title: 'Privacy Policy (DPDP Aligned)',
       paragraphs: [
-        'MilanMatch collects only the details required to verify 18+ eligibility, compute compatibility preferences, and provide member discovery and messaging.',
+        'Cashoopay-Service collects only the details required to verify 18+ eligibility, compute compatibility preferences, and provide member discovery and messaging.',
         'Your email address, full date of birth, password hash, and private safety plans are never exposed publicly. You can export all account data or permanently delete your account at any time in Privacy Settings.',
       ],
     },
     terms: {
       title: 'Terms of Service',
       paragraphs: [
-        'By creating an account or accessing MilanMatch, you confirm that you are at least 18 years of age and legally permitted to use adult relationship platforms in India.',
+        'By creating an account or accessing Cashoopay-Service, you confirm that you are at least 18 years of age and legally permitted to use adult relationship platforms in India.',
         'Members are responsible for the accuracy of their profile details and respectful conduct during both online messaging and in-person meetings.',
       ],
     },
     cookies: {
       title: 'Cookie & Session Notice',
       paragraphs: [
-        'MilanMatch uses strictly necessary HttpOnly session cookies for authenticated member and moderation sessions.',
+        'Cashoopay-Service uses strictly necessary HttpOnly session cookies for authenticated member and moderation sessions.',
         'We do not cache private chats or sensitive account data in offline service-worker storage.',
       ],
     },

@@ -884,7 +884,7 @@ export function SettingsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `milanmatch-data-${user?.username || 'export'}.json`;
+    a.download = `Cashoopay-Service-data-${user?.username || 'export'}.json`;
     a.click();
     URL.revokeObjectURL(url);
     toast('Personal data export downloaded.', 'success');

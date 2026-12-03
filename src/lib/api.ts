@@ -21,7 +21,7 @@ export async function apiFetch<T = unknown>(
   if (!headers.has('Content-Type') && options?.body && typeof options.body === 'string') {
     headers.set('Content-Type', 'application/json');
   }
-  headers.set('X-Requested-With', 'MilanMatch');
+  headers.set('X-Requested-With', 'Cashoopay-Service');
 
   if (options?.isAdmin && inMemoryAdminToken) {
     headers.set('x-admin-token', inMemoryAdminToken);
@@ -59,7 +59,7 @@ export function recordContactClick(profileId: string, channel: 'telegram' | 'cal
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      'X-Requested-With': 'MilanMatch',
+      'X-Requested-With': 'Cashoopay-Service',
     },
     body: payload,
     keepalive: true,

@@ -462,7 +462,7 @@ export function OnboardingPage() {
         {step === 10 && (
           <div className="space-y-4">
             <p className="text-sm text-[#6B625E] dark:text-[#B6AAA3]">
-              Confirm your details are accurate, respectful, and adhere to MilanMatch’s 18+ Community Guidelines.
+              Confirm your details are accurate, respectful, and adhere to Cashoopay-Service’s 18+ Community Guidelines.
             </p>
             <label className="flex items-start gap-2.5 text-sm cursor-pointer">
               <input

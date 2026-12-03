@@ -117,7 +117,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
             <div>
               <p className="font-display text-xl font-bold text-[#B22234] dark:text-[#E14E5F]">
-                MilanMatch
+                Cashoopay-Service
               </p>
               <p className="mt-2 text-sm text-[#6B625E] dark:text-[#B6AAA3]">
                 {t.tagline}
@@ -201,7 +201,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                     Call: {PLATFORM_CONTACT.phoneNumber}
                   </a>
                 </li>
-                <li><Link to="/about" className="hover:underline">About MilanMatch</Link></li>
+                <li><Link to="/about" className="hover:underline">About Cashoopay-Service</Link></li>
                 <li><Link to="/how-it-works" className="hover:underline">How It Works</Link></li>
                 <li><Link to="/safety" className="hover:underline">Safety Standards</Link></li>
                 <li><Link to="/faq" className="hover:underline">Help & FAQ</Link></li>
@@ -211,7 +211,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
 
           <div className="mt-10 pt-6 border-t border-[#EAE0D5] dark:border-[#322B27] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#6B625E] dark:text-[#B6AAA3]">
-            <p>© 2026 MilanMatch. 18+ Consenting Adults Only.</p>
+            <p>© 2026 Cashoopay-Service. 18+ Consenting Adults Only.</p>
             <div className="flex flex-wrap items-center gap-4">
               <Link to="/privacy" className="hover:underline">Privacy Policy</Link>
               <Link to="/terms" className="hover:underline">Terms of Service</Link>

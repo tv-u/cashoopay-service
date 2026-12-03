@@ -57,11 +57,11 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     navMembership: 'Membership',
     joinNow: 'Join Free',
     myProfile: 'My Profile',
-    heroTitle: 'Meet Verified Adults Around Zirakpur With Clear Intentions.',
+    heroTitle: 'Cash Payment. No Advance Payment.',
     heroSubtitle:
-      'An 18+ Indian relationship and dating platform built around verified profiles, thoughtful compatibility, and direct Telegram or phone calling connections.',
-    heroPrimaryCta: 'Browse Profiles',
-    heroSecondaryCta: 'Create Account',
+      'Cash payment only. No advance payment required. Contact us directly to confirm service details and availability before making any payment.',
+    heroPrimaryCta: 'Book Now',
+    heroSecondaryCta: 'Contact Us',
     featuredHeading: 'Curated Profiles in Zirakpur',
     featuredSubheading:
       'Every profile connects directly via our Telegram Channel and Phone Calling (+919728199145), alongside private mutual-match messaging.',
@@ -105,11 +105,11 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     navMembership: 'सदस्यता',
     joinNow: 'जुड़ें',
     myProfile: 'मेरी प्रोफ़ाइल',
-    heroTitle: 'ज़िरकपुर के आसपास सत्यापित वयस्कों से सच्चे इरादों के साथ मिलें।',
+    heroTitle: 'नकद भुगतान। कोई अग्रिम भुगतान नहीं।',
     heroSubtitle:
-      '18+ भारतीय डेटिंग और रिलेशनशिप प्लेटफ़ॉर्म — सत्यापित प्रोफ़ाइल, संगतता प्रश्नोत्तरी और सीधे टेलीग्राम व कॉलिंग संपर्क के साथ।',
-    heroPrimaryCta: 'प्रोफ़ाइल देखें',
-    heroSecondaryCta: 'खाता बनाएं',
+      'केवल नकद भुगतान। पहले से कोई पैसा देने की आवश्यकता नहीं। भुगतान करने से पहले सेवा की जानकारी और उपलब्धता की पुष्टि सीधे संपर्क करके करें।',
+    heroPrimaryCta: 'अभी बुक करें',
+    heroSecondaryCta: 'संपर्क करें',
     featuredHeading: 'ज़िरकपुर की चुनिंदा प्रोफ़ाइल्स',
     featuredSubheading:
       'प्रत्येक प्रोफ़ाइल सीधे हमारे टेलीग्राम चैनल और फ़ोन कॉल (+919728199145) से जुड़ी है, साथ ही म्यूचुअल मैच चैट की सुविधा भी है।',
@@ -153,11 +153,11 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     navMembership: 'ਮੈਂਬਰਸ਼ਿਪ',
     joinNow: 'ਸ਼ਾਮਲ ਹੋਵੋ',
     myProfile: 'ਮੇਰੀ ਪ੍ਰੋਫ਼ਾਈਲ',
-    heroTitle: 'ਜ਼ੀਰਕਪੁਰ ਦੇ ਨੇੜੇ ਤਸਦੀਕਸ਼ੁਦਾ ਬਾਲਗਾਂ ਨਾਲ ਸੱਚੇ ਇਰਾਦੇ ਨਾਲ ਮਿਲੋ।',
+    heroTitle: 'ਨਕਦ ਭੁਗਤਾਨ। ਕੋਈ ਅਗਾਊਂ ਭੁਗਤਾਨ ਨਹੀਂ।',
     heroSubtitle:
-      '18+ ਭਾਰਤੀ ਡੇਟਿੰਗ ਅਤੇ ਰਿਸ਼ਤਾ ਪਲੇਟਫ਼ਾਰਮ — ਤਸਦੀਕਸ਼ੁਦਾ ਪ੍ਰੋਫ਼ਾਈਲਾਂ, ਅਨੁਕੂਲਤਾ ਅਤੇ ਸਿੱਧੇ ਟੈਲੀਗ੍ਰਾਮ ਤੇ ਕਾਲਿੰਗ ਕਨੈਕਸ਼ਨ ਦੇ ਨਾਲ।',
-    heroPrimaryCta: 'ਪ੍ਰੋਫ਼ਾਈਲਾਂ ਦੇਖੋ',
-    heroSecondaryCta: 'ਖਾਤਾ ਬਣਾਓ',
+      'ਸਿਰਫ਼ ਨਕਦ ਭੁਗਤਾਨ। ਪਹਿਲਾਂ ਤੋਂ ਕੋਈ ਪੈਸਾ ਦੇਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਭੁਗਤਾਨ ਤੋਂ ਪਹਿਲਾਂ ਸੇਵਾ ਅਤੇ ਉਪਲਬਧਤਾ ਦੀ ਪੁਸ਼ਟੀ ਸਿੱਧਾ ਸੰਪਰਕ ਕਰਕੇ ਕਰੋ।',
+    heroPrimaryCta: 'ਹੁਣੇ ਬੁੱਕ ਕਰੋ',
+    heroSecondaryCta: 'ਸੰਪਰਕ ਕਰੋ',
     featuredHeading: 'ਜ਼ੀਰਕਪੁਰ ਦੀਆਂ ਖ਼ਾਸ ਪ੍ਰੋਫ਼ਾਈਲਾਂ',
     featuredSubheading:
       'ਹਰ ਪ੍ਰੋਫ਼ਾਈਲ ਸਿੱਧਾ ਸਾਡੇ ਟੈਲੀਗ੍ਰਾਮ ਚੈਨਲ ਅਤੇ ਫ਼ੋਨ ਕਾਲ (+919728199145) ਨਾਲ ਜੁੜੀ ਹੈ।',

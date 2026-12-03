@@ -74,8 +74,8 @@ export function parseCookies(cookieHeader: string | undefined): Record<string, s
   return out;
 }
 
-export const SESSION_COOKIE_NAME = 'milanmatch_session';
-export const ADMIN_COOKIE_NAME = 'milanmatch_admin';
+export const SESSION_COOKIE_NAME = 'Cashoopay-Service_session';
+export const ADMIN_COOKIE_NAME = 'Cashoopay-Service_admin';
 
 export function setAuthCookie(res: Response, req: Request, name: string, token: string): void {
   const isHttps = req.secure || req.headers['x-forwarded-proto'] === 'https';

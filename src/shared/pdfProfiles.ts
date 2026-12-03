@@ -306,7 +306,7 @@ export const PDF_PROFILES: ProfileRecord[] = [
       valuesPriority: 'Trust & honesty',
     },
     [
-      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for MilanMatch.' },
+      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for Cashoopay-Service.' },
       { question: 'Ideal connection', answer: 'Unforced, respectful, and grounded in shared everyday values.' },
     ],
     { sourceNote: 'Age verified 18+ in onboarding', openToMatch: true }
@@ -328,8 +328,8 @@ export const PDF_PROFILES: ProfileRecord[] = [
       valuesPriority: 'Shared humor & warmth',
     },
     [
-      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for MilanMatch.' },
-      { question: 'Best way to reach out', answer: 'Send a warm hello on MilanMatch or connect directly via Telegram.' },
+      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for Cashoopay-Service.' },
+      { question: 'Best way to reach out', answer: 'Send a warm hello on Cashoopay-Service or connect directly via Telegram.' },
     ],
     { sourceNote: 'Age verified 18+ in onboarding', openToMatch: true }
   ),
@@ -350,7 +350,7 @@ export const PDF_PROFILES: ProfileRecord[] = [
       valuesPriority: 'Trust & honesty',
     },
     [
-      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for MilanMatch.' },
+      { question: 'Age & Identity Note', answer: '18+ verified member profile confirmed for Cashoopay-Service.' },
       { question: 'What I appreciate immediately', answer: 'Politeness, clarity, and genuine respect for boundaries.' },
     ],
     { sourceNote: 'Age verified 18+ in onboarding', openToMatch: true }

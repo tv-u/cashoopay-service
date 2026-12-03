@@ -55,7 +55,7 @@ function csrfOriginGuard(req: Request, res: Response, next: NextFunction): void 
     next();
     return;
   }
-  const hasRequestedWith = req.headers['x-requested-with'] === 'MilanMatch';
+  const hasRequestedWith = req.headers['x-requested-with'] === 'Cashoopay-Service';
   const hasBearer = Boolean(req.headers.authorization?.startsWith('Bearer '));
   const origin = req.headers.origin;
   const host = req.headers['x-forwarded-host'] || req.headers.host;
@@ -288,7 +288,7 @@ async function startServer() {
     const age = calculateAgeFromDob(parsed.data.dob);
     if (age === null || age < 18) {
       res.status(400).json({
-        error: 'Registration rejected: MilanMatch is strictly for adults aged 18 and older.',
+        error: 'Registration rejected: Cashoopay-Service is strictly for adults aged 18 and older.',
       });
       return;
     }
@@ -364,7 +364,7 @@ async function startServer() {
     db.notifications.unshift({
       id: `notif-${crypto.randomUUID()}`,
       userId: newUser.id,
-      title: 'Welcome to MilanMatch',
+      title: 'Welcome to Cashoopay-Service',
       body: 'Complete your 10-step onboarding profile and verification to personalize compatibility.',
       href: '/onboarding',
       read: false,
@@ -1666,11 +1666,11 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`MilanMatch server running on http://0.0.0.0:${PORT}`);
+    console.log(`Cashoopay-Service server running on http://0.0.0.0:${PORT}`);
   });
 }
 
 startServer().catch((err) => {
-  console.error('Failed to start MilanMatch server:', err);
+  console.error('Failed to start Cashoopay-Service server:', err);
   process.exit(1);
 });

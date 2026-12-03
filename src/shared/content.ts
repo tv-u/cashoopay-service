@@ -99,7 +99,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     readTime: '4 min read',
     body: [
       'Meeting someone in person after connecting online works best when both people feel unhurried and comfortable. Always choose a familiar public space during daytime or early evening hours—such as a busy café along VIP Road or a well-lit plaza near Chandigarh.',
-      'Before heading out, use the MilanMatch Date Safety Planner to record your venue, time, and a trusted contact. You can generate an expiring share link that lets a friend or family member know when you arrive and when you check in safely afterward.',
+      'Before heading out, use the Cashoopay-Service Date Safety Planner to record your venue, time, and a trusted contact. You can generate an expiring share link that lets a friend or family member know when you arrive and when you check in safely afterward.',
       'Keep your private home address, financial details, and identity documents private. Genuine connections respect steady pacing and clear personal boundaries.',
     ],
   },
@@ -113,20 +113,20 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     readTime: '3 min read',
     body: [
       'Generic greetings rarely tell you whether two people share the same outlook on everyday life. Instead of one-word openers, respond to a specific prompt or shared interest on someone’s profile.',
-      'MilanMatch calculates compatibility strictly from your real questionnaire responses—communication style, weekend pace, relationship pace, and core values—so you can see why two profiles align without guesswork.',
-      'Whether you connect inside MilanMatch chat, on Telegram, or over a voice call, clear and respectful communication builds trust from the very first conversation.',
+      'Cashoopay-Service calculates compatibility strictly from your real questionnaire responses—communication style, weekend pace, relationship pace, and core values—so you can see why two profiles align without guesswork.',
+      'Whether you connect inside Cashoopay-Service chat, on Telegram, or over a voice call, clear and respectful communication builds trust from the very first conversation.',
     ],
   },
   {
     slug: 'understanding-dpdp-privacy-and-consent',
-    title: 'How Consent, 18+ Verification, and Data Controls Work on MilanMatch',
+    title: 'How Consent, 18+ Verification, and Data Controls Work on Cashoopay-Service',
     excerpt:
       'An overview of how member privacy, age eligibility enforcement, and instant export or deletion requests protect your account.',
     category: 'Privacy & Trust',
     publishedAt: 'November 2026',
     readTime: '5 min read',
     body: [
-      'MilanMatch is strictly an 18+ platform. Server-side date-of-birth checks prevent underage account creation, and profile verification reviews confirm identity and photo authenticity.',
+      'Cashoopay-Service is strictly an 18+ platform. Server-side date-of-birth checks prevent underage account creation, and profile verification reviews confirm identity and photo authenticity.',
       'Under our privacy standards aligned with India’s Digital Personal Data Protection principles, you remain in control of your personal records. You can download a complete export of your account data or initiate account deletion directly from your Privacy & Data Settings.',
       'Essential safety features—including blocking, reporting, unmatching, and Date Safety check-ins—are always free for every member regardless of subscription tier.',
     ],
@@ -135,7 +135,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
 
 export const FAQ_ITEMS = [
   {
-    q: 'Are all profiles on MilanMatch 18+ verified?',
+    q: 'Are all profiles on Cashoopay-Service 18+ verified?',
     a: 'Yes. Every account registration undergoes strict server-side 18+ date-of-birth validation, and curated profiles go through identity, photo consent, and moderation checks.',
   },
   {

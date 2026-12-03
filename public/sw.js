@@ -1,4 +1,4 @@
-const CACHE_NAME = 'milanmatch-public-v1';
+const CACHE_NAME = 'Cashoopay-Service-public-v1';
 const SAFE_PUBLIC_ASSETS = ['/', '/manifest.webmanifest', '/assets/icon.svg'];
 
 self.addEventListener('install', (event) => {

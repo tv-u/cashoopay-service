@@ -1,5 +1,5 @@
 {
-  "name": "MilanMatch",
+  "name": "Cashoopay-Service",
   "description": "Real People. Genuine Connections. An 18+ relationship and dating discovery platform for India.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

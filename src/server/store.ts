@@ -61,7 +61,7 @@ export interface DatabaseState {
 }
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
-const DB_FILE = path.join(DATA_DIR, 'milanmatch.db.json');
+const DB_FILE = path.join(DATA_DIR, 'Cashoopay-Service.db.json');
 
 function buildInitialStories(): StoryRecord[] {
   const now = Date.now();
@@ -137,11 +137,11 @@ function buildInitialEvents(): EventRecord[] {
       venue: 'VIP Road Courtyard Lounge, Zirakpur',
       dateTime: '2026-12-19T17:30:00.000Z',
       description:
-        'A calm, moderated early-evening coffee gathering for 18+ verified MilanMatch members in Zirakpur and Tricity.',
+        'A calm, moderated early-evening coffee gathering for 18+ verified Cashoopay-Service members in Zirakpur and Tricity.',
       capacity: 30,
       rsvpUserIds: [],
       checkedInUserIds: [],
-      createdBy: 'MilanMatch Community Team',
+      createdBy: 'Cashoopay-Service Community Team',
       status: 'UPCOMING',
       createdAt: '2026-12-03T08:00:00.000Z',
     },
@@ -157,7 +157,7 @@ function buildInitialEvents(): EventRecord[] {
       capacity: 40,
       rsvpUserIds: [],
       checkedInUserIds: [],
-      createdBy: 'MilanMatch Community Team',
+      createdBy: 'Cashoopay-Service Community Team',
       status: 'UPCOMING',
       createdAt: '2026-12-03T08:00:00.000Z',
     },
@@ -187,7 +187,7 @@ function createSeedState(): DatabaseState {
     auditLogs: [],
     contactClicks: [],
     settings: {
-      siteName: 'MilanMatch',
+      siteName: 'Cashoopay-Service',
       maintenanceMode: false,
       requireModerationBeforePublish: true,
     },
