@@ -6,7 +6,7 @@ import { useApp } from '../context/AppContext.tsx';
 import { apiFetch } from '../lib/api.ts';
 import { ProfileCard, type EnrichedProfile } from '../components/ProfileCard.tsx';
 import { BLOG_POSTS, CITIES_DATA, FAQ_ITEMS } from '../shared/content.ts';
-import { PLATFORM_CONTACT } from '../shared/pdfProfiles.ts';
+import { PDF_PROFILES, PLATFORM_CONTACT } from '../shared/pdfProfiles.ts';
 import type { LanguageCode } from '../shared/types.ts';
 
 export function HomePage() {
@@ -21,9 +21,9 @@ export function HomePage() {
   async function loadProfiles() {
     try {
       const res = await apiFetch<{ profiles: EnrichedProfile[] }>('/api/profiles');
-      setProfiles(res.profiles);
+      setProfiles(Array.isArray(res.profiles) && res.profiles.length > 0 ? res.profiles : PDF_PROFILES);
     } catch {
-      setProfiles([]);
+      setProfiles(PDF_PROFILES);
     } finally {
       setLoading(false);
     }
