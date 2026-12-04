@@ -2,16 +2,17 @@
   "name": "cashoopay-service — Real People. Genuine Connections.",
   "short_name": "cashoopay-service",
   "description": "An 18+ relationship and dating discovery platform for India in English, Hindi, and Punjabi.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#FEFAF5",
   "theme_color": "#B22234",
   "icons": [
     {
-      "src": "/assets/icon.svg",
+      "src": "./assets/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "scope": "./"
 }

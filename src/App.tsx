@@ -32,7 +32,7 @@ import { AdminDashboardPage, PublicInfoPage } from './pages/PublicAndAdminPages.
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppProvider>
         <Layout>
           <Routes>
